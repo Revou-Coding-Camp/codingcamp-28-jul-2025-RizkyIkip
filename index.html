@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Portfolio</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <img src="images/ikip.jpeg" alt="Logo REVO" class="logo-img" />
+        </div>
+        <nav class="navigation">
+            <button class="nav-btn active" data-target="home">Home</button>
+            <button class="nav-btn" data-target="profile">Profile</button>
+            <button class="nav-btn" data-target="myskils">My Skils</button>
+            <button class="nav-btn" data-target="message">Message Us</button>
+        </nav>
+    </header>
+
+    <!-- Welcome Section -->
+    <section id="home" class="welcome-section">
+        <div class="welcome-content">
+            <h1>Hi Ikipp, Welcome To Website</h1>
+            <p class="subtitle">Ini Adalah Website Iseng-Iseng Buat Coding Camp Software Engineering RevoU</p>
+        </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile" class="profile-section">
+        <div class="profile-container">
+            <h2>Profile</h2>
+            <div class="profile-content">
+                <div class="profile-image">
+                    <img src="images/ikip.jpeg" alt="Profile Picture" class="profile-img" />
+                </div>
+                <div class="profile-info">
+                    <h3>Rizky Noor Fazila</h3>
+                    <p class="profile-title">Iseng-Iseng Buat Web </p>
+                    <div class="profile-details">
+                        <p><strong>About:</strong> Ini Adalah Website Iseng Yang Saya Buat Karena Saya Sedang Mengikuti Coding Camp Software Engineering RevoU Dan ini Adalah Website Ke 3 Yang Saya Buat</p>
+                        
+                        <p><strong>Education:</strong> Student</p>
+                        
+                        <p><strong>hobby:</strong></p>
+                        <ul>
+                            <li>Badminton</li>
+                            <li>Playing Game</li>
+                            <li>Membaca Manhwa</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Skills Section -->
+    <section id="myskils" class="myskills-section">
+        <div class="skills-container">
+            <h2>My Skills</h2>
+            <div class="myskills-grid">
+                <div class="myskills-item">
+                    <div class="myskills-circle">
+                        <img src="images/AE.png" alt="Adobe After Effects" class="circle-img" />
+                    </div>
+                    <p>Adobe After Effect</p>
+                </div>
+                <div class="myskills-item">
+                    <div class="myskills-circle">
+                        <img src="images/AI.png" alt="Adobe Illustrator" class="circle-img" />
+                    </div>
+                    <p>Adobe Illustrator</p>
+                </div>
+                <div class="myskills-item">
+                    <div class="myskills-circle">
+                        <img src="images/PR.png" alt="Adobe Premiere Pro" class="circle-img" />
+                    </div>
+                    <p>Adobe Premiere Pro</p>
+                </div>
+                <div class="myskills-item">
+                    <div class="myskills-circle">
+                        <img src="images/PS.png" alt="Adobe Photoshop" class="circle-img" />
+                    </div>
+                    <p>Adobe Photoshop</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message Section -->
+    <section id="message" class="message-section">
+        <div class="message-container-wrapper">
+            <h2>Message Us</h2>
+            <div class="message-container">
+                <div class="message-form">
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input type="text" id="name" placeholder="Nama" />
+                    </div>
+                    <div class="form-group">
+                        <label for="birthdate">Tanggal Lahir</label>
+                        <input type="date" id="birthdate" />
+                    </div>
+                    <div class="form-group">
+                        <label for="gender">Jenis Kelamin</label>
+                        <div class="radio-group">
+                            <input type="radio" id="male" name="gender" value="Laki-Laki" checked />
+                            <label for="male">Laki-Laki</label>
+                            <input type="radio" id="female" name="gender" value="Perempuan" />
+                            <label for="female">Perempuan</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="reason">Pesan</label>
+                        <textarea id="reason" placeholder="Pesan"></textarea>
+                    </div>
+                    <button type="button" class="submit-btn" onclick="submitForm()">
+                        Submit
+                    </button>
+                </div>
+                <div class="message-info">
+                    <div class="info-box">
+                        <p><strong>Current time:</strong> <span id="current-time"></span></p>
+                        <p><strong>Nama:</strong> <span id="display-name">-</span></p>
+                        <p><strong>Tanggal Lahir:</strong> <span id="display-birthdate">-</span></p>
+                        <p><strong>Jenis Kelamin:</strong> <span id="display-gender">-</span></p>
+                        <p><strong>Pesan:</strong> <span id="display-message">-</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Created By @rizfazl_</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
